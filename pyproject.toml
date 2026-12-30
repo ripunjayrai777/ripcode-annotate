@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ripcode-annotate"
+version = "0.1.0"
+description = "Image annotation library and GUI for learning data annotation"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Ripu" }]
+requires-python = ">=3.9"
+dependencies = ["pillow>=9"]
+
+[project.scripts]
+ripannotate = "ripcode_annotate.cli:main"

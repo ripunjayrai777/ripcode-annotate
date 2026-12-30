@@ -1,0 +1,22 @@
+{
+  "image": "abc (3).jpeg",
+  "width": 1280,
+  "height": 963,
+  "class": null,
+  "shapes": [
+    {
+      "type": "box",
+      "label": "hhh",
+      "points": [
+        [
+          653.36,
+          157.04
+        ],
+        [
+          791.14,
+          368.9
+        ]
+      ]
+    }
+  ]
+}
